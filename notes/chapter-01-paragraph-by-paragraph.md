@@ -4,7 +4,8 @@
 ✍️ This is my **deep-read** version: I go through the chapter **one paragraph at a time**, quote a few
 words so I know exactly where I am in the book, and then explain that paragraph in my own simple words.
 Wherever the book shows an **illustration** (in this excerpt that means **Table 1.1** and **Table 1.2**),
-I explain the illustration fully too.
+I first **copy it verbatim** into the note (a "📋 Copied straight from the book" block, transcribed
+exactly as printed), and *then* explain it.
 
 > 📌 This excerpt covers **book pages 1–6**. I checked the PDF: pages are scanned images of the text,
 > and the *only* illustrations in this range are the two tables — there are no diagrams/figures yet
@@ -140,7 +141,43 @@ nailed down. If any of the three is vague, the problem is *not* well-posed yet.
 
 ### 🖼️ ILLUSTRATION — **Table 1.1: "Some successful applications of machine learning"** (book p.3)
 
-This is the first illustration. It's a table of **four** worked success stories. Here's each row explained:
+**📋 Copied straight from the book (the illustration itself, transcribed exactly as printed):**
+
+> • **Learning to recognize spoken words.**
+> All of the most successful speech recognition systems employ machine learning in some form.
+> For example, the SPHINX system (e.g., Lee 1989) learns speaker-specific strategies for recognizing
+> the primitive sounds (phonemes) and words from the observed speech signal. Neural network
+> learning methods (e.g., Waibel et al. 1989) and methods for learning hidden Markov models
+> (e.g., Lee 1989) are effective for automatically customizing to individual speakers, vocabularies,
+> microphone characteristics, background noise, etc. Similar techniques have potential applications
+> in many signal-interpretation problems.
+>
+> • **Learning to drive an autonomous vehicle.**
+> Machine learning methods have been used to train computer-controlled vehicles to steer correctly
+> when driving on a variety of road types. For example, the ALVINN system (Pomerleau 1989)
+> has used its learned strategies to drive unassisted at 70 miles per hour for 90 miles on public
+> highways among other cars. Similar techniques have possible applications in many sensor-based
+> control problems.
+>
+> • **Learning to classify new astronomical structures.**
+> Machine learning methods have been applied to a variety of large databases to learn general
+> regularities implicit in the data. For example, decision tree learning algorithms have been used
+> by NASA to learn how to classify celestial objects from the second Palomar Observatory Sky
+> Survey (Fayyad et al. 1995). This system is now used to automatically classify all objects in the
+> Sky Survey, which consists of three terabytes of image data.
+>
+> • **Learning to play world-class backgammon.**
+> The most successful computer programs for playing games such as backgammon are based on
+> machine learning algorithms. For example, the world's top computer program for backgammon,
+> TD-GAMMON (Tesauro 1992, 1995), learned its strategy by playing over one million practice
+> games against itself. It now plays at a level competitive with the human world champion. Similar
+> techniques have applications in many practical problems where very large search spaces must be
+> examined efficiently.
+>
+> **TABLE 1.1**
+> Some successful applications of machine learning.
+
+**Now my explanation.** It's a table of **four** worked success stories. Here's each row explained:
 
 1. **Learning to recognize spoken words.**
    All the best speech systems use ML. The **SPHINX** system learns speaker-specific ways to recognize
@@ -199,7 +236,47 @@ you can't tell whether learning happened.
 
 ### 🖼️ ILLUSTRATION — **Table 1.2: "Some disciplines and examples of their influence on machine learning"** (book p.4)
 
-The second illustration. It lists each contributing field and the **specific idea** it donates to ML.
+**📋 Copied straight from the book (the illustration itself, transcribed exactly as printed):**
+
+> • **Artificial intelligence**
+> Learning symbolic representations of concepts. Machine learning as a search problem. Learning
+> as an approach to improving problem solving. Using prior knowledge together with training data
+> to guide learning.
+>
+> • **Bayesian methods**
+> Bayes' theorem as the basis for calculating probabilities of hypotheses. The naive Bayes classifier.
+> Algorithms for estimating values of unobserved variables.
+>
+> • **Computational complexity theory**
+> Theoretical bounds on the inherent complexity of different learning tasks, measured in terms of
+> the computational effort, number of training examples, number of mistakes, etc. required in order
+> to learn.
+>
+> • **Control theory**
+> Procedures that learn to control processes in order to optimize predefined objectives and that learn
+> to predict the next state of the process they are controlling.
+>
+> • **Information theory**
+> Measures of entropy and information content. Minimum description length approaches to learning.
+> Optimal codes and their relationship to optimal training sequences for encoding a hypothesis.
+>
+> • **Philosophy**
+> Occam's razor, suggesting that the simplest hypothesis is the best. Analysis of the justification for
+> generalizing beyond observed data.
+>
+> • **Psychology and neurobiology**
+> The power law of practice, which states that over a very broad range of learning problems,
+> people's response time improves with practice according to a power law. Neurobiological studies
+> motivating artificial neural network models of learning.
+>
+> • **Statistics**
+> Characterization of errors (e.g., bias and variance) that occur when estimating the accuracy of a
+> hypothesis based on a limited sample of data. Confidence intervals, statistical tests.
+>
+> **TABLE 1.2**
+> Some disciplines and examples of their influence on machine learning.
+
+**Now my explanation.** It lists each contributing field and the **specific idea** it donates to ML.
 Here's each row in plain English:
 
 - **Artificial intelligence:** learning **symbolic representations** of concepts; viewing **learning as
