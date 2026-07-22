@@ -21,7 +21,12 @@ For every chapter I write:
 
 | Chapter | Topic | Notes | Status |
 |--------|-------|-------|--------|
-| 1 | Introduction (Well-Posed Learning Problems, Designing a Learning System) | [notes/chapter-01-introduction.md](notes/chapter-01-introduction.md) | ✅ In progress (excerpt covers book pp. 1–6) |
+| 1 | Introduction — **page-by-page** summary + linked glossary | [notes/chapter-01-introduction.md](notes/chapter-01-introduction.md) | ✅ Excerpt covers book pp. 1–6 |
+| 1 | Introduction — **paragraph-by-paragraph** deep read + illustrations (Table 1.1 & 1.2) explained | [notes/chapter-01-paragraph-by-paragraph.md](notes/chapter-01-paragraph-by-paragraph.md) | ✅ Excerpt covers book pp. 1–6 |
+
+### Two ways I take notes
+- **Page-by-page** — a quick overview file: one short summary per page + a glossary of every new word I looked up. Good for revision.
+- **Paragraph-by-paragraph** — a slow, deep-read file: I quote a few words to anchor each paragraph, explain it in my own words, and explain every **illustration** (tables/figures) entry-by-entry. Good for really understanding.
 
 ---
 *These are personal study notes, written in my own words for learning purposes. All credit for the
